@@ -1,0 +1,35 @@
+/* Impor font Poppins dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Menerapkan font dan background utama */
+body.login-bg {
+    font-family: 'Poppins', sans-serif;
+    /* Background gelap dari gambar */
+    background-color: #0d1a26;
+    /* Pola tech/circuit transparan di background */
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(52, 211, 153, 0.1) 0%, transparent 25%),
+        radial-gradient(circle at 80% 70%, rgba(52, 211, 153, 0.1) 0%, transparent 25%),
+        radial-gradient(circle at 30% 80%, rgba(52, 211, 153, 0.05) 0%, transparent 20%);
+    background-size: 100% 100%;
+    overflow: hidden; /* Mencegah scroll */
+}
+
+/* Kartu utama dengan efek kaca (glassmorphism) */
+.login-card {
+    background: rgba(30, 41, 59, 0.7); /* Latar belakang semi-transparan */
+    backdrop-filter: blur(15px); /* Efek blur */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(52, 211, 153, 0.2);
+    
+    /* Efek cahaya/glow hijau dari gambar */
+    box-shadow: 0 0 60px -10px rgba(52, 211, 153, 0.3);
+}
+
+/* Panel kanan yang berwarna mint */
+.right-panel {
+    /* Warna mint/hijau muda dari gambar */
+    background-color: #f0fdf4; /* Tailwind 'green-50' */
+    border-radius: 1.5rem; /* rounded-3xl */
+}
+

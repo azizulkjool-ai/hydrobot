@@ -1,0 +1,96 @@
+/* === BACKGROUND UTAMA FOTO === */
+body {
+    /* Foto Greenhouse High Quality */
+    background-image: url('https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Efek Parallax */
+    color: white;
+}
+
+/* Overlay Gelap & Glassmorphism */
+.bg-overlay {
+    background: linear-gradient(to bottom, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95));
+    min-height: 100vh;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Tambahan kompatibilitas Safari */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Text Gradient (Perbaikan di sini) */
+.text-accent { color: #4ade80; }
+
+.text-gradient {
+    background: linear-gradient(to right, #4ade80, #22c55e);
+    
+    /* Standar properti untuk kompatibilitas */
+    background-clip: text;
+    
+    /* Vendor prefix untuk Chrome/Safari/Edge */
+    -webkit-background-clip: text;
+    
+    /* Membuat warna teks transparan agar background gradient muncul */
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Scrollbar Kustom */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0F172A; }
+::-webkit-scrollbar-thumb { background: #22c55e; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #16a34a; }
+
+/* ... kode lama ... */
+
+/* === ANIMASI TAMBAHAN === */
+
+/* 1. Efek Kilatan pada Tombol (Shimmer) */
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.btn-shimmer {
+    background: linear-gradient(110deg, #16a34a 8%, #22c55e 18%, #16a34a 33%);
+    background-size: 200% 100%;
+    animation: 1.5s shimmer linear infinite;
+}
+
+/* 2. Efek Gambar Melayang Halus */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* 3. Background Blob Bergerak (Dekorasi) */
+.blob {
+    position: absolute;
+    filter: blur(80px);
+    opacity: 0.4;
+    z-index: -1;
+    animation: moveBlob 10s infinite alternate;
+}
+
+@keyframes moveBlob {
+    from { transform: translate(0, 0) scale(1); }
+    to { transform: translate(50px, -50px) scale(1.2); }
+}
+
+/* Sembunyikan Scrollbar tapi tetap bisa discroll */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
